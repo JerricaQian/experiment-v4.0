@@ -1,0 +1,11 @@
+name = "design-cognition-experiment-v4"
+main = "worker/src/staging.js"
+compatibility_date = "2026-11-16"
+workers_dev = true
+preview_urls = false
+keep_vars = true
+
+[[d1_databases]]
+binding = "PROMPTS_DB"
+database_name = "design-cognition-prompts-v4"
+database_id = "e1ea711c-cba3-467e-8b9e-4ce8b384e64b"
